@@ -1,0 +1,9 @@
+{
+  "name": "windy.third.fastjson2",
+  "displayName": "FastJson2",
+  "version": "1.0.0",
+  "unity": "2019.4",
+  "description": "Unity FastJson2",
+  "dependencies": {
+  }
+}
